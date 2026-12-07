@@ -31,6 +31,7 @@ If your class MongoDB uses a different connection string, give it to mongosh bef
 
 - Census TIGERweb (current incorporated places and counties; 2020 Census ZCTAs): https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Current/MapServer
 - Layers and GEOIDs: incorporated places layer 28 (Akron 3901000, Kent 3939872); counties layer 82 (Summit 39153, Portage 39133); ZCTAs layer 2 (44312 and 44240). GeoJSON requested in EPSG:4326.
+- The Akron and Kent exercise geometries split two rings at repeated vertices so MongoDB can read them. Both parts of each ring and all original coordinates are retained.
 - What a ZCTA means: https://www.census.gov/programs-surveys/geography/guidance/geo-areas/zctas.html
 - Akron-area point coordinates: Summit County GIS address points, https://scgis.summitoh.net/hosted/rest/services/Address_Points/MapServer/0
 - Kent-area point coordinates: Census Geocoder, https://geocoding.geo.census.gov/geocoder/ . These are street-range estimates, not surveyed parcel locations. The facility address source for each point is recorded in `data/addresses.json`.
